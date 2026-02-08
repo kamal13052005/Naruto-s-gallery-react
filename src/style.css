@@ -1,0 +1,92 @@
+.container {
+  padding: 40px 20px;
+  background: radial-gradient(circle, #1a0505 0%, #000000 100%);
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+}
+
+.main-heading {
+  text-align: center;
+  font-size: 48px;
+  margin-bottom: 50px;
+  color: red;
+  text-shadow: 0 0 15px rgba(255, 0, 0, 0.8);
+  letter-spacing: 4px;
+  font-weight: 900;
+}
+
+.Cardgal {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #0a0a0a;
+  border: 1px solid #330000;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.2s ease-in;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  border-color: red;
+  box-shadow: 0 0 25px rgba(255, 0, 0, 0.5);
+}
+
+.card-img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  filter: grayscale(30%) contrast(1.1);
+  transition: 0.4s;
+}
+
+.card:hover .card-img {
+  filter: grayscale(0%) contrast(1.2);
+}
+
+.card-info {
+  padding: 20px;
+  text-align: center;
+  background: linear-gradient(to top, #000, #1a1a1a);
+}
+
+.card-info h3 {
+  color: red;
+  margin: 0 0 10px 0;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+
+.card-info p {
+  color: #999;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+/* Responsive Logic */
+@media (max-width: 1100px) {
+  .Cardgal {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .Cardgal {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  
+  .main-heading {
+    font-size: 2rem;
+  }
+  
+  .card-img {
+    height: 350px;
+  }
+}
